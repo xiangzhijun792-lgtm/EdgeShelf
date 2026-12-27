@@ -1,0 +1,33 @@
+{
+  "side": "left",
+  "pinned": false,
+  "panel_width": 324.0,
+  "panel_height_ratio": 0.78,
+  "edge_strip_width": 6.0,
+  "bg_color": "#15171E",
+  "bg_opacity": 0.97,
+  "hover_open_delay_ms": 70,
+  "leave_close_delay_ms": 200,
+  "active_category": 0,
+  "spring": {
+    "stiffness": 390.0,
+    "damping": 33.0,
+    "mass": 1.0
+  },
+  "categories": [
+    { "name": "常用", "items": [] },
+    { "name": "办公", "items": [] },
+    { "name": "开发", "items": [] },
+    { "name": "工具", "items": [] },
+    {
+      "name": "系统",
+      "items": [
+        { "name": "文件资源管理器", "path": "C:\\Windows\\explorer.exe" },
+        { "name": "任务管理器", "path": "C:\\Windows\\System32\\Taskmgr.exe" },
+        { "name": "控制面板", "path": "C:\\Windows\\System32\\control.exe" },
+        { "name": "系统设置", "path": "ms-settings:", "icon": "C:\\Windows\\System32\\control.exe" },
+        { "name": "回收站", "path": "shell:RecycleBinFolder" }
+      ]
+    }
+  ]
+}
